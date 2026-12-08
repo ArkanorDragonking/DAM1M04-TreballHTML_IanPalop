@@ -33,7 +33,17 @@ body {
 }
 
 .targeta {
-
+    max-width: 360px;
+    margin: 24px auto;
+    padding: 20px;
+    background-color: #101010;
+    color: #F5F2FA;
+    border: 1px solid #2A1838;
+    border-top: 3px solid #D00000;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .button {
