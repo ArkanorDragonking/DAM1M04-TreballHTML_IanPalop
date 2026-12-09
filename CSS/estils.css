@@ -1,3 +1,13 @@
+@font-face {
+    font-family: "FuenteBandRock";
+    src: url("fuentes/MetalMania-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+
 h1 {
     background-color:#101010;
     color: #FF6A00;
