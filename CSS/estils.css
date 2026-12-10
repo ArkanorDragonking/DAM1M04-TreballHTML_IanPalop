@@ -74,6 +74,11 @@ header ul {
   padding: 0;
 }
 
+header ul li {
+  display: inline-block;
+  margin-left: 15px;
+}
+
 
 
 body {
