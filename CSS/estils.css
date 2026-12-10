@@ -43,7 +43,17 @@ h3 {
 }
 
 header {
-
+    position: sticky;
+    top: 0;
+    left: 0;
+    widht: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
+    background-color:#2A1838;
+    color: white;
+    padding: 10px 30px;
+    height: 70px;
+    line-height: 50px;
 }
 
 body {
