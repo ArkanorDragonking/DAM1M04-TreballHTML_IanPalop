@@ -91,6 +91,15 @@ header ul li a:hover {
   background-color: #333333;
 }
 
+header h1 {
+   background-color: transparent;
+   border-bottom: none;
+   padding: 0;
+   margin: 0;
+   font-size: 28px;
+   line-height: normal; 
+}
+
 
 
 body {
