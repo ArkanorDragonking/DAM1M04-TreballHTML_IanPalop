@@ -62,6 +62,13 @@ header h3, header img {
     margin: 0;
 }
 
+header img {
+    height: 45px;
+    margin-left: 10px;
+}
+
+
+
 body {
     background-color: #120B18;
     color: #F5F2FA;
