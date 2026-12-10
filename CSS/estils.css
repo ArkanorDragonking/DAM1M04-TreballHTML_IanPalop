@@ -87,6 +87,10 @@ header ul li a {
   border-radius: 5px;
 }
 
+header ul li a:hover {
+  background-color: #333333;
+}
+
 
 
 body {
