@@ -216,6 +216,72 @@ body {
 }
 
 footer {
+    background-color: #120B18;
+    color: #FFFFFF;
+    padding: 20px 30px;
+    border-top: 3px solid #D00000;
+    box-sizing: border-box;
+    clear: both;
+    overflow: hidden;
+}
 
+footer p {
+    float: left;
+    margin: 0;
+    line-height: 44px;
+    font-family: "BangersLocal", sans-serif;
+    letter-spacing: 0.5px;
+    font-size: 16px;
+}
+
+.social-links {
+    float: right;
+}
+
+.social-links a {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+    padding: 8px;
+    border-radius: 6px;
+    background-color: #2A1838;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+
+.social-links a i {
+    display: block;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.social-links a:hover {
+    background-color: #FF6A00;
+    color: #101010;
+    transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+    footer {
+        text-align: center;
+        padding: 18px 16px;
+    }
+
+    footer p,
+    .social-links {
+        float: none;
+        line-height: normal;
+    }
+
+    footer p {
+        margin-bottom: 12px;
+    }
+
+    .social-links a {
+        margin: 0 6px;
+    }
 }
 
