@@ -263,6 +263,16 @@ footer p {
     transform: translateY(-3px);
 }
 
+.social-links a i,
+.social-links a svg {
+    display: block;
+    font-size: 24px;
+    width: 24px;
+    height: 24px;
+    line-height: 1;
+    fill: currentColor;
+}
+
 
 @media (max-width: 768px) {
     footer {
