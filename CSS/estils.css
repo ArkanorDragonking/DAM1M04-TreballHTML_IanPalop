@@ -94,6 +94,8 @@ header ul li a:hover {
 header h1 {
    background-color: transparent;
    border-bottom: none;
+   display: inline-block;
+   vertical-align: middle;
    padding: 0;
    margin: 0;
    font-size: 28px;
