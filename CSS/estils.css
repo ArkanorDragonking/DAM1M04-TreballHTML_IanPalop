@@ -151,6 +151,8 @@ body {
     border-radius: 10px;
     border: 3px solid #FF6A00;
     display: inline-block;
+    animation: hero-pols-rock 2.4s ease-in-out infinite;
+    animation-play-state: running;
 }
 
 .hero-anim-checkbox {
@@ -180,12 +182,11 @@ body {
 
 
 #hero-anim-toggle:checked ~ .hero .hero-img {
-    animation: hero-pols-rock 2.4s ease-in-out infinite;
+    animation-play-state: running;
 }
 
-
 #hero-anim-toggle:not(:checked) ~ .hero .hero-img {
-    animation: none;
+    animation-play-state: paused;
 }
 
 #hero-anim-toggle:not(:checked) ~ .hero .estat-on {
@@ -1341,5 +1342,23 @@ footer p {
 
     .formulari-rock {
         padding: 20px 16px;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        animation-play-state: paused !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .scroll-reveal {
+        opacity: 1 !important;
+        transform: none !important;
     }
 }
