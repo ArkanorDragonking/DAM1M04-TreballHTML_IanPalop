@@ -604,3 +604,157 @@ footer p {
     }
 }
 
+.musica-main {
+    padding: 36px 30px;
+    box-sizing: border-box;
+}
+
+.discografia-section,
+.cancons-section {
+    max-width: 1120px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+}
+
+
+.tab-radio {
+    display: none;
+}
+
+.tabs-labels {
+    margin: 20px 0 28px 0;
+}
+
+.tab-label {
+    display: inline-block;
+    padding: 11px 24px;
+    margin: 0 8px;
+    background-color: #2A1838;
+    color: #FFFFFF;
+    border: 2px solid #FF6A00;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.tab-label:hover {
+    background-color: #FF6A00;
+    color: #101010;
+}
+
+#tab-albums:checked ~ .tabs-labels label[for="tab-albums"],
+#tab-senzills:checked ~ .tabs-labels label[for="tab-senzills"] {
+    background-color: #FF6A00;
+    color: #101010;
+    transform: translateY(-2px);
+}
+
+.tab-panel {
+    display: none;
+}
+
+#tab-albums:checked ~ .panel-albums,
+#tab-senzills:checked ~ .panel-senzills {
+    display: block;
+}
+
+
+.discografia-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+
+.disc-card {
+    flex: 1 1 320px;
+    max-width: 440px;
+    background-color: #2A1838;
+    border: 2px solid #D00000;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.disc-card:hover {
+    transform: translateY(-6px);
+    border-color: #FF6A00;
+    box-shadow: 0 10px 24px rgba(255, 106, 0, 0.25);
+}
+
+.disc-cover {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    display: inline-block;
+}
+
+.disc-card h3 {
+    margin: 0 0 6px 0;
+    text-align: center;
+}
+
+.disc-any {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    background-color: #180E22;
+    color: #FF6A00;
+    font-size: 15px;
+}
+
+.disc-card p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+.audio-player-box {
+    background-color: #180E22;
+    border: 2px solid #FF6A00;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 720px;
+    margin: 20px auto 28px auto;
+}
+
+.audio-titol {
+    margin: 0 0 12px 0;
+    font-size: 18px;
+}
+
+.audio-player-box audio {
+    width: 100%;
+    max-width: 520px;
+}
+
+.llista-cancons {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+}
+
+.canço-item {
+    background-color: #2A1838;
+    border-left: 4px solid #FF6A00;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.canço-item:hover {
+    transform: translateX(4px);
+    background-color: #361F47;
+}
