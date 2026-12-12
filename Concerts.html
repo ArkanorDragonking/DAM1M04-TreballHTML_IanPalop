@@ -22,6 +22,83 @@
         <li><a href="musica.html">Musica</a></li>
     </ul>
 </header>
+<main class="concerts-main">
+    <section class="concerts-section" aria-label="Gira i concerts de Rockrexers">
+        <h2>Gira Extinció Elèctrica</h2>
+
+        
+        <div class="filtres-wrapper">
+            <input type="radio" name="filtre-concerts" id="filtre-tots" class="filtre-radio" checked>
+            <input type="radio" name="filtre-concerts" id="filtre-proxims" class="filtre-radio">
+            <input type="radio" name="filtre-concerts" id="filtre-esgotats" class="filtre-radio">
+
+            <div class="filtres-controls">
+                <label for="filtre-tots" class="filtre-btn">Tots</label>
+                <label for="filtre-proxims" class="filtre-btn">Pròxims concerts</label>
+                <label for="filtre-esgotats" class="filtre-btn">Esgotats</label>
+            </div>
+
+            <div class="concerts-llista">
+                
+                <article class="concert-card concert-proxim">
+                    <p class="concert-data"><i class="fa-regular fa-calendar"></i> 18 d'abril de 2027</p>
+                    <h3>Barcelona</h3>
+                    <p class="concert-recinte"><i class="fa-solid fa-location-dot"></i> Sala Apolo</p>
+                    <p class="concert-estat estat-disponible">Entrades disponibles</p>
+                    <a href="#comprar-barcelona" class="btn-entrada">Comprar entrades</a>
+                </article>
+
+                
+                <article class="concert-card concert-esgotat">
+                    <span class="badge-esgotat">ESGOTAT</span>
+                    <p class="concert-data"><i class="fa-regular fa-calendar"></i> 2 de maig de 2027</p>
+                    <h3>Madrid</h3>
+                    <p class="concert-recinte"><i class="fa-solid fa-location-dot"></i> La Riviera</p>
+                    <p class="concert-estat estat-esgotat">Sense entrades disponibles</p>
+                    <a href="#llista-espera-madrid" class="btn-entrada btn-esgotat">Consultar llista d'espera</a>
+                </article>
+
+                
+                <article class="concert-card concert-proxim">
+                    <p class="concert-data"><i class="fa-regular fa-calendar"></i> 15 de maig de 2027</p>
+                    <h3>València</h3>
+                    <p class="concert-recinte"><i class="fa-solid fa-location-dot"></i> Sala Moon</p>
+                    <p class="concert-estat estat-disponible">Últimes entrades</p>
+                    <a href="#comprar-valencia" class="btn-entrada">Comprar entrades</a>
+                </article>
+
+                
+                <article class="concert-card concert-esgotat">
+                    <span class="badge-esgotat">ESGOTAT</span>
+                    <p class="concert-data"><i class="fa-regular fa-calendar"></i> 29 de maig de 2027</p>
+                    <h3>Bilbao</h3>
+                    <p class="concert-recinte"><i class="fa-solid fa-location-dot"></i> Santana 27</p>
+                    <p class="concert-estat estat-esgotat">Entrades exhaurides</p>
+                    <a href="#consultar-bilbao" class="btn-entrada btn-esgotat">Consultar informació</a>
+                </article>
+
+                
+                <article class="concert-card concert-proxim">
+                    <p class="concert-data"><i class="fa-regular fa-calendar"></i> 12 de juny de 2027</p>
+                    <h3>Saragossa</h3>
+                    <p class="concert-recinte"><i class="fa-solid fa-location-dot"></i> Teatro de las Esquinas</p>
+                    <p class="concert-estat estat-disponible">Entrades disponibles</p>
+                    <a href="#comprar-saragossa" class="btn-entrada">Comprar entrades</a>
+                </article>
+
+                
+                <article class="concert-card concert-esgotat">
+                    <span class="badge-esgotat">ESGOTAT</span>
+                    <p class="concert-data"><i class="fa-regular fa-calendar"></i> 26 de juny de 2027</p>
+                    <h3>Sevilla</h3>
+                    <p class="concert-recinte"><i class="fa-solid fa-location-dot"></i> Sala Custom</p>
+                    <p class="concert-estat estat-esgotat">Entrades exhaurides</p>
+                    <a href="#consultar-sevilla" class="btn-entrada btn-esgotat">Consultar informació</a>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
 
 <footer>
   <p>© 2024 Rockrexers. Tots els drets reservats.</p>

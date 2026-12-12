@@ -984,3 +984,182 @@ footer p {
         margin: 4px;
     }
 }
+
+.concerts-main {
+    padding: 36px 30px;
+    box-sizing: border-box;
+}
+
+.concerts-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.filtre-radio {
+    display: none;
+}
+
+.filtres-controls {
+    margin: 20px 0 30px 0;
+}
+
+.filtre-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 0 8px;
+    background-color: #2A1838;
+    color: #FFFFFF;
+    border: 2px solid #FF6A00;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.filtre-btn:hover {
+    background-color: #3D2252;
+    transform: translateY(-2px);
+}
+
+
+@keyframes control-activat {
+    0% {
+        transform: scale(0.95);
+    }
+    60% {
+        transform: scale(1.06) translateY(-3px);
+    }
+    100% {
+        transform: scale(1) translateY(-2px);
+    }
+}
+
+#filtre-tots:checked ~ .filtres-controls label[for="filtre-tots"],
+#filtre-proxims:checked ~ .filtres-controls label[for="filtre-proxims"],
+#filtre-esgotats:checked ~ .filtres-controls label[for="filtre-esgotats"] {
+    background-color: #FF6A00;
+    color: #101010;
+    box-shadow: 0 0 14px rgba(255, 106, 0, 0.55);
+    animation: control-activat 0.35s ease forwards;
+}
+
+
+#filtre-proxims:checked ~ .concerts-llista .concert-esgotat {
+    display: none;
+}
+
+#filtre-esgotats:checked ~ .concerts-llista .concert-proxim {
+    display: none;
+}
+
+
+.concerts-llista {
+    text-align: center;
+}
+
+.concert-card {
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    min-width: 260px;
+    margin: 12px 1%;
+    padding: 22px 20px;
+    background-color: #2A1838;
+    border: 2px solid #FF6A00;
+    border-radius: 10px;
+    box-sizing: border-box;
+    text-align: left;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.concert-card:hover {
+    transform: translateY(-4px);
+}
+
+.concert-card h3 {
+    text-align: left;
+    margin: 6px 0 8px 0;
+    font-size: 24px;
+}
+
+.concert-data,
+.concert-recinte,
+.concert-estat {
+    margin: 6px 0;
+    font-size: 16px;
+}
+
+.estat-disponible {
+    color: #7CFF6B;
+    margin-bottom: 16px;
+}
+
+
+.concert-esgotat {
+    background-color: #1B0A12;
+    border-color: #D00000;
+    opacity: 0.9;
+}
+
+.badge-esgotat {
+    display: inline-block;
+    background-color: #D00000;
+    color: #FFFFFF;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.estat-esgotat {
+    color: #FF5959;
+    margin-bottom: 16px;
+}
+
+
+.btn-entrada {
+    display: inline-block;
+    background-color: #FF6A00;
+    color: #101010;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-entrada:hover {
+    background-color: #FFFFFF;
+    color: #101010;
+}
+
+.btn-esgotat {
+    background-color: #4A111A;
+    color: #FFD6D6;
+    border: 1px solid #D00000;
+}
+
+.btn-esgotat:hover {
+    background-color: #D00000;
+    color: #FFFFFF;
+}
+
+
+@media (max-width: 850px) {
+    .concert-card {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    .filtre-btn {
+        display: block;
+        margin: 8px auto;
+        max-width: 240px;
+    }
+}
