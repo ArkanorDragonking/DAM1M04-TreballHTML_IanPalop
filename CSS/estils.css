@@ -38,9 +38,121 @@ h3 {
     text-align: center;
 }
 
-.central {
-
+body {
+    margin: 0;
+    background-color: #101010;
+    color: #FFFFFF;
+    font-family: "BangersLocal", sans-serif;
 }
+
+
+.hero {
+    padding: 40px 30px;
+    background-color: #180E22;
+    border-bottom: 3px solid #D00000;
+    overflow: hidden;
+}
+
+.hero-content {
+    float: left;
+    width: 52%;
+    box-sizing: border-box;
+    padding-right: 20px;
+}
+
+.hero-slogan {
+    font-size: 28px;
+    color: #FFFFFF;
+    margin: 0 0 24px 0;
+    letter-spacing: 0.5px;
+}
+
+.btn-destacat,
+.btn-secundari {
+    display: inline-block;
+    background-color: #FF6A00;
+    color: #101010;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-destacat:hover,
+.btn-secundari:hover {
+    background-color: #D00000;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.hero-media {
+    float: right;
+    width: 45%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.hero-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #FF6A00;
+    display: inline-block;
+}
+
+.hero-anim-checkbox {
+    display: none;
+}
+
+.hero-anim-switch {
+    display: inline-block;
+    margin-top: 20px;
+    margin-left: 12px;
+    padding: 10px 16px;
+    background-color: #2A1838;
+    border: 2px solid #FF6A00;
+    border-radius: 6px;
+    cursor: pointer;
+    vertical-align: middle;
+    user-select: none;
+}
+
+.hero-anim-switch .estat-off {
+    display: none;
+    color: #FF6A00;
+}
+
+.hero-anim-switch .estat-on {
+    color: #7CFF6B;
+}
+
+#hero-anim-toggle:checked ~ .hero .hero-img {
+    animation: hero-pols-rock 2.4s ease-in-out infinite;
+}
+
+#hero-anim-toggle:not(:checked) ~ .hero .hero-img {
+    animation: none;
+}
+
+#hero-anim-toggle:not(:checked) ~ .hero .estat-on {
+    display: none;
+}
+
+#hero-anim-toggle:not(:checked) ~ .hero .estat-off {
+    display: inline;
+}
+
+@keyframes hero-pols-rock {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.025);
+    }
+}
+
 
 header {
     position: sticky;
