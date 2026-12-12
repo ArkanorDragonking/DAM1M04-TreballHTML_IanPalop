@@ -22,7 +22,90 @@
         <li><a href="musica.html">Musica</a></li>
     </ul>
 </header>
+<main class="musica-main">
+    <section class="discografia-section" aria-label="Discografia de Rockrexers">
+        <h2>Discografia de Rockrexers</h2>
 
+
+        <div class="tabs-wrapper">
+            <input type="radio" name="discografia-tab" id="tab-albums" class="tab-radio" checked>
+            <input type="radio" name="discografia-tab" id="tab-senzills" class="tab-radio">
+
+            <div class="tabs-labels">
+                <label for="tab-albums" class="tab-label">Àlbums</label>
+                <label for="tab-senzills" class="tab-label">Senzills</label>
+            </div>
+
+
+            <div class="tab-panel panel-albums">
+                <div class="discografia-flex">
+                    <article class="disc-card">
+                        <img src="img/album-extincio.png" alt="Portada de l'àlbum Extinció Elèctrica" class="disc-cover">
+                        <h3>Extinció Elèctrica</h3>
+                        <span class="disc-any">2026</span>
+                        <p>LP de rock pesat i riffs volcànics amb himnes concebuts per fer tremolar l'escenari.</p>
+                    </article>
+
+                    <article class="disc-card">
+                        <img src="img/album-jurassic-riff.png" alt="Portada de l'àlbum Rugit Juràssic" class="disc-cover">
+                        <h3>Rugit Juràssic</h3>
+                        <span class="disc-any">2024</span>
+                        <p>El debut de la banda, carregat de bateries atronadores, baixos ferotges i esperit reptilià.</p>
+                    </article>
+                </div>
+            </div>
+
+
+            <div class="tab-panel panel-senzills">
+                <div class="discografia-flex">
+                    <article class="disc-card">
+                        <img src="img/single-tirano.png" alt="Portada del senzill Tirano de dientes" class="disc-cover">
+                        <h3>Tirano de dientes</h3>
+                        <span class="disc-any">2026</span>
+                        <p>Un tema explosiu sobre la gana voraç del T-Rex quan surt a caçar amb energia elèctrica.</p>
+                    </article>
+
+                    <article class="disc-card">
+                        <img src="img/single-lava.png" alt="Portada del senzill Sangre de Lava" class="disc-cover">
+                        <h3>Sangre de Lava</h3>
+                        <span class="disc-any">2025</span>
+                        <p>Senzill ràpid i contundent amb solo de guitarra incandescent i tornada directa a l'estadi.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cancons-section" aria-label="Cançons destacades">
+        <h2>5 cançons destacades</h2>
+
+        <div class="audio-player-box">
+            <p class="audio-titol">Escolta una mostra: <strong>Tirano de dientes</strong></p>
+            <audio controls preload="metadata">
+                <source src="audio/tirano-de-dientes.mp3" type="audio/mpeg">
+                El teu navegador no admet l'element d'àudio HTML5.
+            </audio>
+        </div>
+
+        <ol class="llista-cancons">
+            <li class="canço-item">
+                <strong>1. Tirano de dientes</strong> — Quan cau la nit i l'estómac del T-Rex rugeix amb fam ferotge, res no s'interposa entre ell i el seu festí.
+            </li>
+            <li class="canço-item">
+                <strong>2. Extinció Elèctrica</strong> — Descàrrega de guitarres distorsionades que obre el nou disc amb força imparable.
+            </li>
+            <li class="canço-item">
+                <strong>3. Sangre de Lava</strong> — Ritme accelerat i foc a l'escenari inspirat en les erupcions més intenses.
+            </li>
+            <li class="canço-item">
+                <strong>4. Rugit Juràssic</strong> — Un crit de guerra clàssic de la banda amb percussió de pedra i metall.
+            </li>
+            <li class="canço-item">
+                <strong>5. Cames Curtes, Gran Riff</strong> — Mig to d'humor rockero i actitud sense complexos dalt de l'escenari.
+            </li>
+        </ol>
+    </section>
+</main>
 <footer>
   <p>© 2024 Rockrexers. Tots els drets reservats.</p>
 
