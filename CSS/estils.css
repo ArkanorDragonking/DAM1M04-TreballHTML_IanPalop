@@ -187,7 +187,25 @@ body {
     text-align: left;
     margin-top: 0;
 }
+.novetats-grid-simulat {
+    max-width: 1000px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+}
 
+.novetat-item {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-width: 240px;
+    margin: 10px 1%;
+    padding: 18px;
+    background-color: #180E22;
+    border: 2px solid #2A1838;
+    border-radius: 8px;
+    box-sizing: border-box;
+    text-align: left;
+}
 header {
     position: sticky;
     top: 0;
