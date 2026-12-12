@@ -22,7 +22,100 @@
         <li><a href="musica.html">Musica</a></li>
     </ul>
 </header>
+<main class="contacte-main">
+    <section class="contacte-info-section" aria-label="Informació de contacte de Rockrexers">
+        <h2>Contacta amb Rockrexers</h2>
 
+        <div class="contacte-columnes">
+            <div class="dades-contacte">
+                <h3>Dades del local i management</h3>
+                <p><i class="fa-solid fa-location-dot"></i> <strong>Adreça:</strong> Carrer del Garatge Juràssic, 42, 08014 Barcelona, Espanya</p>
+                <p><i class="fa-solid fa-phone"></i> <strong>Telèfon:</strong> <a href="tel:+34930123456">+34 930 123 456</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <strong>Correu electrònic:</strong> <a href="mailto:booking@rockrexers-fictici.es">booking@rockrexers-fictici.es</a></p>
+            </div>
+
+            <div class="mapa-box">
+                <h3>Ubicació (Barcelona, Espanya)</h3>
+                <iframe
+                    class="google-mapa"
+                    title="Mapa de Barcelona, Espanya"
+                    src="https://www.google.com/maps?q=Barcelona,+Spain&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="formulari-section" aria-label="Formulari de contacte">
+        <h2>Envia'ns un missatge</h2>
+
+        <form class="formulari-rock" action="#" method="post" novalidate>
+            <div class="camp-grup">
+                <label for="nom">Nom complet *</label>
+                <input
+                    type="text"
+                    id="nom"
+                    name="nom"
+                    placeholder="Ex: Marc Puig"
+                    required
+                    minlength="2"
+                    pattern="[A-Za-zÀ-ÿ\s'\-]{2,60}"
+                    title="Introdueix un nom vàlid (només lletres i espais, mínim 2 caràcters)">
+            </div>
+
+            <div class="camp-grup">
+                <label for="telefon">Telèfon *</label>
+                <input
+                    type="tel"
+                    id="telefon"
+                    name="telefon"
+                    placeholder="Ex: 612345678 o +34 612 345 678"
+                    required
+                    pattern="(\+34\s?)?[6789]\d{2}(\s?\d{3}\s?\d{3}|\s?\d{2}\s?\d{2}\s?\d{2})"
+                    title="Introdueix un telèfon vàlid (ex: 612345678 o +34 612 345 678)">
+            </div>
+
+            <div class="camp-grup">
+                <label for="correu">Correu electrònic *</label>
+                <input
+                    type="email"
+                    id="correu"
+                    name="correu"
+                    placeholder="Ex: nom@exemple-fictici.es"
+                    required
+                    pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+                    title="Introdueix una adreça de correu electrònic vàlida">
+            </div>
+
+            <div class="camp-grup">
+                <label for="motiu">Motiu de contacte *</label>
+                <select id="motiu" name="motiu" required>
+                    <option value="">Selecciona un motiu...</option>
+                    <option value="concerts">Contractació i concerts</option>
+                    <option value="premsa">Premsa i ressenyes</option>
+                    <option value="merchandatge">Merchandatge i vinils</option>
+                    <option value="altres">Altres consultes</option>
+                </select>
+            </div>
+
+            <div class="camp-grup">
+                <label for="missatge">Missatge *</label>
+                <textarea
+                    id="missatge"
+                    name="missatge"
+                    rows="5"
+                    placeholder="Escriu aquí el teu missatge..."
+                    required
+                    minlength="10"
+                    pattern="[\s\S]{10,800}"
+                    title="El missatge ha de tenir almenys 10 caràcters"></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar missatge</button>
+        </form>
+    </section>
+</main>
 <footer>
   <p>© 2024 Rockrexers. Tots els drets reservats.</p>
 

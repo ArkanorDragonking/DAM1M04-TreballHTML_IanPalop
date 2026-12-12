@@ -1163,3 +1163,183 @@ footer p {
         max-width: 240px;
     }
 }
+
+.contacte-main {
+    padding: 36px 30px;
+    box-sizing: border-box;
+}
+
+.contacte-info-section,
+.formulari-section {
+    max-width: 1020px;
+    margin: 0 auto 44px auto;
+    text-align: center;
+}
+
+.contacte-columnes {
+    margin-top: 22px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.dades-contacte {
+    float: left;
+    width: 46%;
+    background-color: #2A1838;
+    border: 2px solid #D00000;
+    border-radius: 10px;
+    padding: 22px;
+    box-sizing: border-box;
+}
+
+.dades-contacte h3,
+.mapa-box h3 {
+    text-align: left;
+    margin-top: 0;
+}
+
+.dades-contacte p {
+    line-height: 1.5;
+    margin: 0 0 14px 0;
+}
+
+.dades-contacte p:last-child {
+    margin-bottom: 0;
+}
+
+.dades-contacte a {
+    color: #FF6A00;
+    text-decoration: none;
+}
+
+.dades-contacte a:hover {
+    text-decoration: underline;
+}
+
+.mapa-box {
+    float: right;
+    width: 51%;
+    background-color: #180E22;
+    border: 2px solid #FF6A00;
+    border-radius: 10px;
+    padding: 22px;
+    box-sizing: border-box;
+}
+
+.google-mapa {
+    display: block;
+    width: 100%;
+    height: 250px;
+    border: 0;
+    border-radius: 8px;
+}
+
+
+.formulari-rock {
+    max-width: 680px;
+    margin: 22px auto 0 auto;
+    background-color: #2A1838;
+    border: 2px solid #D00000;
+    border-radius: 10px;
+    padding: 26px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.camp-grup {
+    margin-bottom: 18px;
+}
+
+.camp-grup label {
+    display: block;
+    margin-bottom: 6px;
+    color: #FFFFFF;
+    font-size: 16px;
+    letter-spacing: 0.4px;
+}
+
+.camp-grup input,
+.camp-grup select,
+.camp-grup textarea {
+    width: 100%;
+    padding: 11px 14px;
+    background-color: #120B18;
+    color: #FFFFFF;
+    border: 2px solid #4E3166;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+/* ANIMACIÓ / TRANSICIÓ EN REBRE EL FOCUS */
+@keyframes camp-focus-pols {
+    0% {
+        transform: scale(0.99);
+    }
+    60% {
+        transform: scale(1.015);
+    }
+    100% {
+        transform: scale(1.01);
+    }
+}
+
+.camp-grup input:focus,
+.camp-grup select:focus,
+.camp-grup textarea:focus {
+    outline: none;
+    background-color: #180E22;
+    border-color: #FF6A00;
+    box-shadow: 0 0 12px rgba(255, 106, 0, 0.45);
+    animation: camp-focus-pols 0.3s ease forwards;
+}
+
+
+.camp-grup input:not(:placeholder-shown):valid,
+.camp-grup textarea:not(:placeholder-shown):valid,
+.camp-grup select:valid:not([value=""]) {
+    border-color: #4AD66D;
+}
+
+.camp-grup input:not(:placeholder-shown):invalid,
+.camp-grup textarea:not(:placeholder-shown):invalid {
+    border-color: #FF4D4D;
+    background-color: #240B12;
+}
+
+.btn-enviar {
+    display: inline-block;
+    background-color: #FF6A00;
+    color: #101010;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #D00000;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 850px) {
+    .dades-contacte,
+    .mapa-box {
+        float: none;
+        width: 100%;
+    }
+
+    .dades-contacte {
+        margin-bottom: 20px;
+    }
+
+    .formulari-rock {
+        padding: 20px 16px;
+    }
+}
