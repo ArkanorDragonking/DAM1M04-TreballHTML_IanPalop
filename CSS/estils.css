@@ -205,39 +205,52 @@ body {
     }
 }
 
-.album-section,
-.novetats-section,
-.svg-section {
+.album-section {
     padding: 40px 30px;
     box-sizing: border-box;
     overflow: hidden;
+    text-align: center;
 }
 
 .album-card {
     max-width: 820px;
     margin: 20px auto 0 auto;
     background-color: #2A1838;
-    padding: 20px;
+    padding: 28px 24px;
     border-radius: 10px;
     border: 2px solid #D00000;
+    box-sizing: border-box;
     overflow: hidden;
+    text-align: center;
 }
 
 .album-cover {
-    float: inherit;
-    width: 220px;
+    float: none;
+    display: block;
+    width: 240px;
+    max-width: 100%;
     height: auto;
+    margin: 0 auto 18px auto;
     border-radius: 8px;
-    margin-right: 24px;
 }
 
 .album-info {
-    overflow: hidden;
+    overflow: visible;
+    max-width: 580px;
+    margin: 0 auto;
 }
 
 .album-info h3 {
-    text-align: left;
-    margin-top: 0;
+    text-align: center;
+    margin: 0 0 10px 0;
+}
+
+.album-info p {
+    margin: 0 0 20px 0;
+}
+
+.album-info .btn-secundari {
+    margin-right: 0;
 }
 .novetats-grid-simulat {
     max-width: 1000px;
