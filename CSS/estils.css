@@ -93,6 +93,9 @@ header ul li a:hover {
 }
 
 header h1 {
+   position: absolute;
+   left: 50%;
+   transform: translateX(-50%);
    background-color: transparent;
    border-bottom: none;
    display: inline-block;
@@ -101,6 +104,63 @@ header h1 {
    margin: 0 0 0 12px;
    font-size: 28px;
    line-height: normal; 
+}
+
+.menu-checkbox,
+.menu-icon {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        min-height: 70px;
+        line-height: normal;
+        padding: 12px 20px;
+    }
+
+    header h1 {
+        position: static;
+        transform: none;
+        display: inline-block;
+        vertical-align: middle;
+        font-size: 20px;
+        margin-left: 8px;
+    }
+
+    .menu-icon {
+        display: inline-block;
+        float: right;
+        font-size: 28px;
+        color: #FF6A00;
+        cursor: pointer;
+        line-height: 45px;
+        user-select: none;
+    }
+
+    .nav-menu ul {
+        display: none;
+        float: none;
+        clear: both;
+        background-color: #120B18;
+        margin-top: 12px;
+        border-top: 2px solid #D00000;
+    }
+
+    .menu-checkbox:checked ~ .nav-menu ul {
+        display: block;
+    }
+
+    .nav-menu ul li {
+        display: block;
+        margin-left: 0;
+        border-bottom: 1px solid #2A1838;
+    }
+
+    .nav-menu ul li a {
+        display: block;
+        padding: 12px 16px;
+    }
 }
 
 
